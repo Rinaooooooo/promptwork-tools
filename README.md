@@ -1,4 +1,8 @@
 # PromptWork Tools
+**支持我的创作：** 我还做了 **心屿 Xinyu** — 无后端的 AI 陪伴 App（Android 免费版，本地运行、数据在自己手机上）：https://promptwork-tools.pages.dev/xinyu/
+
+- 我的爱发电主页：https://afdian.com/item/2f80714ae7c311f18d0652540025c377
+- 心屿正式版（年卡 ¥29.9 / 永久 ¥49.9）在爱发电上架，购买后凭订单号自助领码；海外用户请走 Gumroad：https://xinyuapp.gumroad.com/l/xinyu
 
 **Free AI office tools that save you an hour a week.**
 
